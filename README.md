@@ -1,7 +1,5 @@
 # Hi, I'm Drejelt
 
-Junior Infrastructure / DevOps Engineer and Python developer based in Vilnius, Lithuania.
-
 I build Linux infrastructure, networking, monitoring, and automation projects with a focus on reliability, security, and reproducibility.
 
 My main interests are Linux systems, networking, infrastructure automation, observability, and backend tooling. I enjoy understanding how systems behave under failure, automating repetitive operations, and turning manual configurations into reproducible systems.
